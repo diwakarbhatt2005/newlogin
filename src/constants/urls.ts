@@ -1,0 +1,10 @@
+export const HOME_URL = "/dashboard";
+export const INCOME_DASHBOARD_URL = "/dashboard/income";
+export const DOWNLINE_DASHBOARD_URL = "/dashboard/downline";
+export const PROFILE_PAGE_URL = "/dashboard/me";
+export const SUPPORT_PAGE_URL = "/dashboard/support";
+export const MARKETING_PAGE_URL = "/dashboard/marketing";
+export const LEADERBOARD_PAGE_URL = "/dashboard/leaderboard";
+export const LOGIN_PAGE_URL = "/auth/login";
+export const LOGOUT_PAGE_URL = "/auth/logout";
+export const FORGOT_PASSWORD_PAGE_URL = "/auth/password/reset";
